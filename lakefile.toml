@@ -1,0 +1,5 @@
+name = "sudoku16"
+defaultTargets = ["Results"]
+[[lean_lib]]
+name = "Results"
+roots = ["Arith154", "Arith155", "Arith156", "Arith157", "Arithmetic163", "Average", "Blades154", "Block154", "Boost", "Chance154", "Charge155", "Check129", "Chunk155", "Columns163", "Cross155", "Disjoint", "Events163", "Family154", "Geometry", "Global155", "Groups", "Harris", "Head155", "HeadCount", "Large129", "Linked157", "Literals154", "Markers154", "Mass", "Match155", "Moments", "Monotone157", "Neg154", "Overlap", "Pair155", "Pattern154", "Pay155", "Pins154", "ProductCount", "Ready163", "Recipe154", "Restore", "Restore154", "Restore155", "Restore157", "Restore163", "Results", "Rev154", "SchemeMom", "Score154", "Score155", "Score157", "Score163", "Side157", "Step155", "Swap157", "Tags154", "Threshold", "Twin155", "Union157", "Upper154", "Upper155", "Upper157", "Upper163", "Upper173", "Volume154", "WeightedIntersection", "WeightedMom", "WeightedScheme", "Wing154"]

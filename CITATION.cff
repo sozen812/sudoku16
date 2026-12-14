@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite this version of the dataset."
+title: "16×16 Sudoku: a 129-clue critical set and a universal 154-clue upper bound"
+authors:
+  - family-names: "Kanamori"
+    given-names: "Soichiro"
+version: "1.0.0"
+date-released: 2026-12-14
+doi: "10.5281/zenodo.25195259"
+repository-code: "https://github.com/sozen812/sudoku16"
+license:
+  - CC-BY-4.0
+  - MIT

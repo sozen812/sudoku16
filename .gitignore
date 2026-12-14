@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.log
+/count
+.DS_Store
